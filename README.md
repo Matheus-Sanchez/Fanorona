@@ -15,6 +15,8 @@
 
 ## Demonstração web
 
+[![Jogar Fanorona](https://img.shields.io/badge/Jogar%20agora-Web%20Edition-16803C?style=for-the-badge&logo=github&logoColor=white)](https://matheus-sanchez.github.io/Fanorona/)
+
 A versão web permite jogar contra o Minimax ou contra outra pessoa no mesmo dispositivo, sem Python, servidor ou dependências externas. Inclui tabuleiro responsivo, destaques de movimentos legais, escolha do tipo de captura, cadeias, contagem de peças, histórico e métricas da busca.
 
 - [Código da demonstração web](docs/index.html)
@@ -22,7 +24,7 @@ A versão web permite jogar contra o Minimax ou contra outra pessoa no mesmo dis
 
 Para jogar localmente, baixe `docs/index.html` e abra-o em um navegador moderno. Para validar o motor, execute `node tests/web-engine.test.cjs` na raiz do repositório.
 
-**Hospedagem GitHub Pages:** em Settings → Pages, selecione Deploy from a branch, branch `main`, pasta `/docs` e Save. Após a publicação, o endereço previsto é `https://matheus-sanchez.github.io/Fanorona/`. A hospedagem ainda precisa ser habilitada.
+**Hospedagem:** GitHub Pages, branch `main`, pasta `/docs`. [Abrir a demonstração online](https://matheus-sanchez.github.io/Fanorona/).
 
 A versão web é uma implementação independente das regras e da busca Minimax com poda alfa-beta; não executa o código Python nem o agente Q-Learning original. A continuação de captura é obrigatória nesta versão, seguindo a implementação acadêmica original; empates por repetição não são detectados automaticamente.
 
