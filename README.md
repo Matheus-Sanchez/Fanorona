@@ -13,6 +13,19 @@
 
 ![Diagrama ilustrativo do tabuleiro e de uma captura por aproximação](assets/board-demo.svg)
 
+## Demonstração web
+
+A versão web permite jogar contra o Minimax ou contra outra pessoa no mesmo dispositivo, sem Python, servidor ou dependências externas. Inclui tabuleiro responsivo, destaques de movimentos legais, escolha do tipo de captura, cadeias, contagem de peças, histórico e métricas da busca.
+
+- [Código da demonstração web](docs/index.html)
+- [Testes do motor JavaScript](tests/web-engine.test.cjs)
+
+Para jogar localmente, baixe `docs/index.html` e abra-o em um navegador moderno. Para validar o motor, execute `node tests/web-engine.test.cjs` na raiz do repositório.
+
+**Hospedagem GitHub Pages:** em Settings → Pages, selecione Deploy from a branch, branch `main`, pasta `/docs` e Save. Após a publicação, o endereço previsto é `https://matheus-sanchez.github.io/Fanorona/`. A hospedagem ainda precisa ser habilitada.
+
+A versão web é uma implementação independente das regras e da busca Minimax com poda alfa-beta; não executa o código Python nem o agente Q-Learning original. A continuação de captura é obrigatória nesta versão, seguindo a implementação acadêmica original; empates por repetição não são detectados automaticamente.
+
 ## Sobre o projeto
 
 Implementação acadêmica do Fanorona, um jogo de estratégia originário de Madagascar, em Python e Pygame. O objetivo do projeto é explorar a tomada de decisão em jogos de dois jogadores por meio de busca adversarial e aprendizado por reforço tabular, disponibilizando uma interface para jogar e observar confrontos entre agentes.
